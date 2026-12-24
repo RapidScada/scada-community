@@ -1,0 +1,8 @@
+<Project>
+
+  <PropertyGroup>
+    <!-- Rapid SCADA 6 source directory used for module references. Override with -p:ScadaV6Dir=... -->
+    <ScadaV6Dir Condition="'$(ScadaV6Dir)' == ''">$(MSBuildThisFileDirectory)..\..\..\scada-v6</ScadaV6Dir>
+  </PropertyGroup>
+
+</Project>
