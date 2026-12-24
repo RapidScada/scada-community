@@ -1,0 +1,69 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ModArcIotDb.Logic", "ModArcIotDb.Logic\ModArcIotDb.Logic.csproj", "{376164B7-CC79-48FD-BF25-AEA43974ACAC}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ModArcIotDb.View", "ModArcIotDb.View\ModArcIotDb.View.csproj", "{12148DB3-A9AA-49CA-AA9B-5CAA6CFC5F16}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ModArcIotDb.Tests", "ModArcIotDb.Tests\ModArcIotDb.Tests.csproj", "{19DB8212-070E-403E-8CA9-24E750411563}"
+EndProject
+Project("{D954291E-2A0B-460D-934E-DC6B0785DB48}") = "ModArcIotDb.Shared", "ModArcIotDb.Shared\ModArcIotDb.Shared.shproj", "{7C2E4C1A-5F6B-4D3E-9A8C-1B2D3E4F5A6B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{376164B7-CC79-48FD-BF25-AEA43974ACAC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{376164B7-CC79-48FD-BF25-AEA43974ACAC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{376164B7-CC79-48FD-BF25-AEA43974ACAC}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{376164B7-CC79-48FD-BF25-AEA43974ACAC}.Debug|x64.Build.0 = Debug|Any CPU
+		{376164B7-CC79-48FD-BF25-AEA43974ACAC}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{376164B7-CC79-48FD-BF25-AEA43974ACAC}.Debug|x86.Build.0 = Debug|Any CPU
+		{376164B7-CC79-48FD-BF25-AEA43974ACAC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{376164B7-CC79-48FD-BF25-AEA43974ACAC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{376164B7-CC79-48FD-BF25-AEA43974ACAC}.Release|x64.ActiveCfg = Release|Any CPU
+		{376164B7-CC79-48FD-BF25-AEA43974ACAC}.Release|x64.Build.0 = Release|Any CPU
+		{376164B7-CC79-48FD-BF25-AEA43974ACAC}.Release|x86.ActiveCfg = Release|Any CPU
+		{376164B7-CC79-48FD-BF25-AEA43974ACAC}.Release|x86.Build.0 = Release|Any CPU
+		{12148DB3-A9AA-49CA-AA9B-5CAA6CFC5F16}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{12148DB3-A9AA-49CA-AA9B-5CAA6CFC5F16}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{12148DB3-A9AA-49CA-AA9B-5CAA6CFC5F16}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{12148DB3-A9AA-49CA-AA9B-5CAA6CFC5F16}.Debug|x64.Build.0 = Debug|Any CPU
+		{12148DB3-A9AA-49CA-AA9B-5CAA6CFC5F16}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{12148DB3-A9AA-49CA-AA9B-5CAA6CFC5F16}.Debug|x86.Build.0 = Debug|Any CPU
+		{12148DB3-A9AA-49CA-AA9B-5CAA6CFC5F16}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{12148DB3-A9AA-49CA-AA9B-5CAA6CFC5F16}.Release|Any CPU.Build.0 = Release|Any CPU
+		{12148DB3-A9AA-49CA-AA9B-5CAA6CFC5F16}.Release|x64.ActiveCfg = Release|Any CPU
+		{12148DB3-A9AA-49CA-AA9B-5CAA6CFC5F16}.Release|x64.Build.0 = Release|Any CPU
+		{12148DB3-A9AA-49CA-AA9B-5CAA6CFC5F16}.Release|x86.ActiveCfg = Release|Any CPU
+		{12148DB3-A9AA-49CA-AA9B-5CAA6CFC5F16}.Release|x86.Build.0 = Release|Any CPU
+		{19DB8212-070E-403E-8CA9-24E750411563}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{19DB8212-070E-403E-8CA9-24E750411563}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{19DB8212-070E-403E-8CA9-24E750411563}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{19DB8212-070E-403E-8CA9-24E750411563}.Debug|x64.Build.0 = Debug|Any CPU
+		{19DB8212-070E-403E-8CA9-24E750411563}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{19DB8212-070E-403E-8CA9-24E750411563}.Debug|x86.Build.0 = Debug|Any CPU
+		{19DB8212-070E-403E-8CA9-24E750411563}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{19DB8212-070E-403E-8CA9-24E750411563}.Release|Any CPU.Build.0 = Release|Any CPU
+		{19DB8212-070E-403E-8CA9-24E750411563}.Release|x64.ActiveCfg = Release|Any CPU
+		{19DB8212-070E-403E-8CA9-24E750411563}.Release|x64.Build.0 = Release|Any CPU
+		{19DB8212-070E-403E-8CA9-24E750411563}.Release|x86.ActiveCfg = Release|Any CPU
+		{19DB8212-070E-403E-8CA9-24E750411563}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(SharedMSBuildProjectFiles) = preSolution
+		ModArcIotDb.Shared\ModArcIotDb.Shared.projitems*{376164b7-cc79-48fd-bf25-aea43974acac}*SharedItemsImports = 5
+		ModArcIotDb.Shared\ModArcIotDb.Shared.projitems*{7c2e4c1a-5f6b-4d3e-9a8c-1b2d3e4f5a6b}*SharedItemsImports = 13
+		ModArcIotDb.Shared\ModArcIotDb.Shared.projitems*{12148db3-a9aa-49ca-aa9b-5caa6cfc5f16}*SharedItemsImports = 5
+	EndGlobalSection
+EndGlobal
